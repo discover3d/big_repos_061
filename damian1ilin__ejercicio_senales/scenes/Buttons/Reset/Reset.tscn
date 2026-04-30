@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://b6cwnncm1xeat"]
+
+[ext_resource type="Texture2D" uid="uid://dlrbytvyhp1kb" path="res://assets/restart.png" id="1"]
+[ext_resource type="Script" path="res://scenes/Buttons/Reset/Reset.gd" id="2_jyu4m"]
+
+[node name="Reset" type="TextureButton"]
+texture_normal = ExtResource("1")
+script = ExtResource("2_jyu4m")
+
+[connection signal="button_down" from="." to="." method="_on_button_down"]
